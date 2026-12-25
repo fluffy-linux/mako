@@ -112,7 +112,6 @@ namespaces = false
 version = {attr = "mako.__version__"}
 
 [tool.distutils.egg_info]
-tag-build = "dev"
 
 [tool.pytest.ini_options]
 addopts = "--tb native -v -r fxX -p warnings"
